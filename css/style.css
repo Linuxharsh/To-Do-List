@@ -1,0 +1,130 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  font-family: 'poppins', sans-serif;
+  box-sizing: border-box;
+}
+.container{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,#153677,#2e085f);
+  padding: 10px;
+}
+.to-do-app{
+  width: 100%;
+  max-width: 540px;
+  background: #fff;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+
+}
+.to-do-app h2{
+  color: #002765;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+
+}
+.to-do-app h2 img{
+  width: 30px;
+  height: 30px;
+  margin-left: 10px;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+input[type="text"]{
+  width: 100%;
+  height: 50px;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 18px;
+  
+  color: #000;
+}
+button{
+  width: 80px;
+  height: 50px;
+  border: none;
+  background: #153677;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  border-radius: 40px;
+}
+ul li{
+  list-style: none;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  background: #f0f0f0;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+ul {
+  list-style: none;
+  padding-left: 60px; /* was 40px — more space for the icon */
+}
+
+ul li {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+ul li::before {
+  content: "";
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-position: center;
+  background-size: cover;
+  position: absolute;
+  top: 12px;
+  left: 0; /* pushes icon further left */
+  background-image: url("../images/unchecked.png");
+}
+
+ul li.checked{
+  color: #000;
+  text-decoration: line-through;
+}
+ul li.checked::before {
+  background-image: url("../images/checked.png");
+}
+ul li span{
+  position: absolute;
+  right: 0px;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  font-size: 23px;
+  color: #555;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+}
+ul li span:hover{
+  background: #edeef0;
+}
+.input-container {
+  display: flex;
+  gap: 10px; /* Adds space between input and button */
+}
+button {
+  margin-left: 10px; /* Pushes button away from input */
+}
+
